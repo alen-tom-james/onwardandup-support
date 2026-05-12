@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Support — Onward & Up</title>
+  <meta name="description" content="Support and FAQ for Onward & Up, a meditative tile puzzle for iPhone.">
+  <style>
+    :root {
+      --bg: #1a1410;
+      --panel: #221a14;
+      --text: #f0e8dc;
+      --muted: #b8a890;
+      --accent: #d4a857;
+      --link: #e8c478;
+      --border: rgba(212, 168, 87, 0.25);
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 24px 96px;
+    }
+    h1 {
+      font-size: 2.25rem;
+      margin: 0 0 4px;
+      color: var(--accent);
+      letter-spacing: -0.02em;
+    }
+    h2 {
+      font-size: 1.35rem;
+      margin-top: 2.5rem;
+      margin-bottom: 0.5rem;
+      color: var(--accent);
+      letter-spacing: -0.01em;
+    }
+    h3 {
+      font-size: 1.05rem;
+      margin-top: 1.5rem;
+      margin-bottom: 0.4rem;
+      color: var(--text);
+    }
+    p, ul, ol { margin: 0.5rem 0 1rem; }
+    ul, ol { padding-left: 1.4rem; }
+    li { margin: 0.3rem 0; }
+    a {
+      color: var(--link);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(232, 196, 120, 0.35);
+    }
+    a:hover { border-bottom-color: var(--link); }
+    .meta {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 2rem;
+    }
+    .hero {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin: 1.5rem 0 2.5rem;
+    }
+    .hero h2 {
+      margin-top: 0;
+      font-size: 1.05rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+    }
+    .hero p { margin-bottom: 0.5rem; }
+    .hero p:last-child { margin-bottom: 0; }
+    .hero .email {
+      font-size: 1.15rem;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    strong { color: var(--text); }
+    details {
+      border-top: 1px solid var(--border);
+      padding: 1rem 0;
+    }
+    details:last-of-type { border-bottom: 1px solid var(--border); }
+    summary {
+      cursor: pointer;
+      font-weight: 600;
+      color: var(--text);
+      font-size: 1.05rem;
+      list-style: none;
+      position: relative;
+      padding-right: 28px;
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::after {
+      content: "+";
+      position: absolute;
+      right: 0;
+      top: -2px;
+      color: var(--accent);
+      font-size: 1.4rem;
+      font-weight: 300;
+      transition: transform 0.2s ease;
+    }
+    details[open] summary::after { transform: rotate(45deg); }
+    details > *:not(summary) {
+      margin-top: 0.6rem;
+    }
+    code {
+      background: rgba(232, 196, 120, 0.1);
+      padding: 1px 6px;
+      border-radius: 4px;
+      font-size: 0.9em;
+      color: var(--link);
+    }
+    hr {
+      border: none;
+      border-top: 1px solid var(--border);
+      margin: 3rem 0;
+    }
+    .footer {
+      color: var(--muted);
+      font-size: 0.85rem;
+      text-align: center;
+    }
+    @media (max-width: 600px) {
+      main { padding: 32px 20px 64px; }
+      h1 { font-size: 1.85rem; }
+      h2 { font-size: 1.2rem; }
+      body { font-size: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Support</h1>
+    <p class="meta"><strong>Onward &amp; Up</strong> · Last updated May 12, 2026</p>
+
+    <div class="hero">
+      <h2>Get in touch</h2>
+      <p>The fastest way to get help is to email me directly. I'm a solo developer and I read every message myself, usually within a day or two.</p>
+      <p class="email"><a href="mailto:alentomjames@gmail.com?subject=Onward%20%26%20Up%20Support">alentomjames@gmail.com</a></p>
+      <p>Please include the version of the app (Settings → ⓘ in the app, or the version shown on the App Store) and a short description of what you were doing when the issue happened.</p>
+    </div>
+
+    <h2>Frequently asked questions</h2>
+
+    <details>
+      <summary>How do I play?</summary>
+      <p>Drag a tile onto an adjacent tile to interact with it. Matching tiles of the same color and same level combine into a single brighter tile one level higher. Some tile types can clear obstacle tiles on contact, and some can be collected for points. There's no time limit and no losing state — only how high you can climb.</p>
+      <p>The first time you launch the game, a short visual tutorial walks you through the basics. You can replay it any time from <strong>Settings → Tutorial</strong>.</p>
+    </details>
+
+    <details>
+      <summary>I tried to drag a tile and nothing happened — is that a bug?</summary>
+      <p>No, it's intentional. Some tile types can't be dragged, and some interactions are blocked unless certain conditions are met (for example, a tile being strong enough to clear an obstacle). The game stays quiet on invalid moves on purpose — silence is the feedback that the move wouldn't have worked. Try a different drag direction or wait for the next tile to spawn.</p>
+    </details>
+
+    <details>
+      <summary>My high score didn't show up on the Game Center leaderboard.</summary>
+      <p>The leaderboard needs Game Center to be active. Open the iOS <strong>Settings</strong> app → <strong>Game Center</strong> and make sure you're signed in. If you're already signed in but the score still isn't appearing:</p>
+      <ul>
+        <li>Make sure your iPhone is connected to the internet.</li>
+        <li>Force-quit the app (swipe up from the bottom and flick Onward &amp; Up away) and reopen it. Scores are submitted on game over and on app launch.</li>
+        <li>Wait a few minutes — Game Center can lag.</li>
+      </ul>
+      <p>If it still isn't working after an hour, email me with your Game Center display name and I'll take a look.</p>
+    </details>
+
+    <details>
+      <summary>My high score disappeared after I got a new iPhone.</summary>
+      <p>High scores sync across your iPhones automatically through iCloud — as long as both phones are signed into the same Apple ID and iCloud Drive is enabled.</p>
+      <p>If your score didn't come across:</p>
+      <ul>
+        <li>On the new phone, open <strong>Settings → [your name] → iCloud</strong> and make sure iCloud Drive is on.</li>
+        <li>Open Onward &amp; Up on the new phone and let it sit on the title screen for ~30 seconds — the sync runs in the background.</li>
+        <li>If it still doesn't appear, your highest score may also be on the Game Center leaderboard. Sign into Game Center on the new device to see it there.</li>
+      </ul>
+    </details>
+
+    <details>
+      <summary>I bought Second Wind but it didn't unlock.</summary>
+      <p>Try this in order:</p>
+      <ol>
+        <li>Close the app fully (swipe it away in the app switcher) and reopen it. Then trigger another game over — the Second Wind option should be active.</li>
+        <li>If that doesn't work, the App Store may still be processing the purchase. Check <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> after 24 hours; if the charge appears there it's been finalized on Apple's side.</li>
+        <li>Email me with your Apple ID receipt (the email Apple sent you when you bought it) and I'll verify and resolve it.</li>
+      </ol>
+      <p>If you'd like a refund instead, Apple handles all refunds for App Store purchases. Visit <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>, find the purchase, and choose "Request a refund." I can't refund App Store purchases directly.</p>
+    </details>
+
+    <details>
+      <summary>How do I restore a Second Wind purchase on a new device?</summary>
+      <p>Second Wind is a consumable purchase (each one is single-use), so there's nothing to "restore" the way you would with a permanent unlock. As long as you're signed into the same Apple ID, every Second Wind you buy is tied to that account and works on any of your devices.</p>
+    </details>
+
+    <details>
+      <summary>The game crashes or freezes.</summary>
+      <p>First steps:</p>
+      <ul>
+        <li>Force-quit the app and reopen it.</li>
+        <li>Restart your iPhone.</li>
+        <li>Make sure you're on the latest version of Onward &amp; Up — check the App Store for an update.</li>
+        <li>Make sure iOS itself is up to date (<strong>Settings → General → Software Update</strong>).</li>
+      </ul>
+      <p>If it still crashes, email me with:</p>
+      <ul>
+        <li>What you were doing in the game when it crashed (e.g., "right after a merge," "as soon as I tapped Continue," "on the title screen").</li>
+        <li>Your iPhone model and iOS version (<strong>Settings → General → About</strong>).</li>
+        <li>Anything reproducible — can you make it happen again?</li>
+      </ul>
+    </details>
+
+    <details>
+      <summary>The sky stopped looking right / a zone won't load.</summary>
+      <p>Onward &amp; Up has six visual zones that change as you climb. If a zone seems stuck or visuals aren't rendering correctly, force-quitting the app and reopening it almost always resolves it. The save state is preserved.</p>
+    </details>
+
+    <details>
+      <summary>How do I turn off sound, music, or haptics?</summary>
+      <p>Tap the speaker icon at the top of the game screen for a quick mute, or open <strong>Settings</strong> inside the app for individual toggles for sound effects, music, ambient sounds, and haptic feedback.</p>
+    </details>
+
+    <details>
+      <summary>Does the game work offline?</summary>
+      <p>Yes. The entire game plays fully offline. Game Center leaderboard submissions and iCloud high-score syncing happen when you're online, but you can play as much as you want without a connection.</p>
+    </details>
+
+    <details>
+      <summary>Will Onward &amp; Up come to iPad or Mac?</summary>
+      <p>For launch, Onward &amp; Up is iPhone-only and portrait-only. iPad and Mac support are on the consideration list but not promised. If you'd love either, let me know — feedback genuinely shapes what I work on next.</p>
+    </details>
+
+    <details>
+      <summary>How do I delete all my data?</summary>
+      <p>Deleting the app from your iPhone removes all local data instantly. To also remove your Game Center scores and iCloud-synced data, visit <a href="https://privacy.apple.com">privacy.apple.com</a> and use Apple's privacy controls. See the <a href="https://alen-tom-james.github.io/onwardandup-privacy/">privacy policy</a> for full detail.</p>
+    </details>
+
+    <h2>Found a bug? Have an idea?</h2>
+    <p>I read every message and reply personally. If you've found something broken, a tile interaction that feels wrong, a sound effect that bothers you, or a feature you wish existed — email me. Solo developers live or die by player feedback, and yours genuinely helps.</p>
+    <p><a href="mailto:alentomjames@gmail.com?subject=Onward%20%26%20Up%20feedback">alentomjames@gmail.com</a></p>
+
+    <h2>Related links</h2>
+    <ul>
+      <li><a href="https://alen-tom-james.github.io/onwardandup-privacy/">Privacy policy</a></li>
+      <li><a href="https://reportaproblem.apple.com">Apple — Report a Problem (refunds &amp; purchase issues)</a></li>
+      <li><a href="https://privacy.apple.com">Apple — Manage your data</a></li>
+    </ul>
+
+    <hr>
+
+    <p class="footer">© 2026 Alen James. Onward &amp; Up is a trademark of Alen James.</p>
+  </main>
+</body>
+</html>
